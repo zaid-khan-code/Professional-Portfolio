@@ -1,0 +1,116 @@
+Muhammad Zaid Khan | Updated November 2026
+1
+MUHAMMAD ZAID KHAN
+Full-Stack Developer | Backend Developer | Cybersecurity Learner
+Karachi, Pakistan | zaid.k.khalil468@gmail.com | +92 3213809914
+LinkedIn: zaid-khan-profile | GitHub: zaid-khan-code
+PROFESSIONAL SUMMARY
+Junior Full-Stack Developer with professional development experience at ESSPL across an internship
+(November 2025–April 2026) and a continuing developer role (May 2026–present). Builds web interfaces,
+backend APIs and relational data workflows using React, TypeScript, Node.js, Express and PostgreSQL. Works
+with senior-engineer feedback, testing and AI-assisted development. Developing a further foundation in
+cybersecurity and networking.
+TECHNICAL SKILLS
+Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3.
+Frontend: React, Next.js, Tailwind CSS, shadcn/ui, Radix UI, Vite, responsive interfaces.
+Backend and data: Node.js, Express, REST APIs, PostgreSQL, Prisma ORM, schema migrations, Firebase
+Firestore; basic MongoDB.
+Identity and testing: JWT, bcrypt, RBAC, NextAuth.js, Google OAuth 2.0, Vitest, Playwright, ESLint.
+Delivery tools: Git, GitHub, GitHub Actions, Vercel, Bun; AI-assisted prototyping, debugging and implementation
+review.
+ENGINEERING EXPERIENCE
+Junior Full-Stack Developer | ESSPL (Electronic Safety and Security Private Limited)
+May 2026 – Present
+Karachi, Pakistan
+Contribute to internal ERP and project-management software across frontend interfaces, backend APIs, business
+workflows, and relational data structures.
+Translate evolving requirements into implementation tasks, debug application issues, review AI-assisted code,
+and iterate features with senior-engineer guidance.
+Work with React/TypeScript, Node.js/Express, PostgreSQL, authentication, RBAC, Git, testing, and deployment
+workflows in ongoing development.
+Full-Stack Developer Intern | ESSPL (Electronic Safety and Security Private Limited)
+November 2025 – April 2026
+Karachi, Pakistan
+Architected and developed HR Management System backend modules using Node.js, Express.js, PostgreSQL,
+JWT, and bcrypt across employee, attendance, leave, shift, and job workflows.
+Designed normalized PostgreSQL schemas and migrations; built REST APIs with three-tier RBAC for
+super_admin, HR, and employee roles.
+Developed EMS Studio with React.js, TypeScript, Tailwind CSS, shadcn/ui, Vitest, and Playwright; collaborated
+through sprint planning and code reviews.
+
+Muhammad Zaid Khan | Updated November 2026
+2
+SELECTED PROJECTS
+EMS by Surely — Employee Management System
+Live demo: https://ems-by-surely.vercel.app/login
+Bring employee records, attendance, leave and everyday HR operations into one role-based workspace.
+Contribution: Developed HR backend modules and frontend workflows across internship and ongoing
+development, with senior-engineer review.
+Implementation: React/TypeScript frontend → modular Node.js/Express REST APIs → PostgreSQL. Server
+modules cover identity, employees, attendance, leave, announcements and audit history.
+Workflows: Employee and employment records; Attendance and shift workflows; Leave requests, policies and
+balances; Role-based HR and employee workflows; Announcements, notifications and audit modules.
+Demo scope: Public demonstration with fictional data. Available demo roles are shown on the login page.
+CMS by Surely — Construction Management System
+Live demo: https://cms-by-surely.vercel.app/
+Track construction vendors, sites, materials, receipts, payments and financial history.
+Contribution: Built the construction-management frontend and backend, database migrations and administrative
+workflows. Public demo presentation is separate from the backend implementation.
+Implementation: Next.js/TypeScript frontend → modular Node.js/Express API → PostgreSQL, with Supabase
+Auth and private image storage. The separately hosted review demo is a React/Vite frontend.
+Workflows: Vendors, sites and material catalogues; Receipts, payments and monthly ledgers; Owner/accountant
+administration and company profiles; Backend reports, audit modules and database migrations; Supabase
+authentication and private image-storage integration.
+Demo scope: Full-stack project. This public demo hosts the frontend for review; backend, database and admin
+implementation are available in the project repository.
+Khatahub — Workshop Management
+Live demo: https://khatahub-zeta.vercel.app/
+Organize workshop vehicles, vendors, service records, receivables, payables and expenses.
+Contribution: Built a workshop-management application covering operational and financial workflows.
+Implementation: Workshop application interface with vehicle, vendor, service and accounting workflows. Backend
+source is private.
+Workflows: Vehicle and vendor records; Workshop service history; Receivables and payables; Expense tracking;
+Financial reports.
+Demo scope: Public workshop demonstration; backend source is not published.
+LearnHub — Learning Management System
+Next.js, React, TypeScript, PostgreSQL, Prisma ORM, NextAuth.js. Developed within a six-person team.
+Contributed to a multi-role LMS with authentication, protected routes, course publishing, progress tracking, REST
+APIs and relational models.
+
+Muhammad Zaid Khan | Updated November 2026
+3
+ADDITIONAL EXPERIENCE
+Founder | Atlas by Surely · Self-employed
+June 2026 – Present
+Sindh, Pakistan · Remote. Founded a freelancing platform focused on verified work delivery and freelancer
+portfolio growth. Developed product strategy and system design, and conducted user research to improve
+marketplace operations.
+Class Representative and Student Guide | Saylani Mass I.T Training (S.M.I.T) · Part-time
+November 2025 – June 2026
+Hybrid. Supported my batch with class updates, coordinated announcements and group discussions, and
+communicated student concerns to instructors.
+Lead Generation Executive | Globium Clouds
+April 2025 – May 2025
+Chat lead generation.
+CREDENTIALS & PROFESSIONAL TRAINING
+Foundations of Cybersecurity | Google
+Course / training · September 2026 | ID: NS2BDW0OCEMG
+Network Architecture Fundamentals | Cisco Networking Academy
+Course / training · September 2026 | ID: HL5SIHB365L9
+Saylani Mass I.T Training Diploma | Saylani Mass I.T Training (S.M.I.T)
+Diploma · June 2026
+CSS Essentials | Cisco Networking Academy
+Course / training · December 2025
+JavaScript Essentials | Cisco Networking Academy
+Course / training · December 2025 | ID: 9124b8b3-3758-42cf-a367-adb256c2e181
+HTML Essentials | Cisco Networking Academy
+Course / training · December 2025 | ID: 6f3a1ddd-2303-45d7-bd43-bbb6fe508920
+Web Development | SZABIST ZABTech iTVE
+Course / training · March 2024 | ID: 00987
+EDUCATION
+Computer Science | Saylani Mass I.T Training (S.M.I.T)
+March 2025 – Present · MERN Stack Development.
+Intermediate (Computer Science) | Government Degree College, Karachi
+August 2025 – Present
+Matric, Computer Science | Scholar School System
+April 2020 – April 2025

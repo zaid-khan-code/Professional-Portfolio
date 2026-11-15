@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('src/animation/types.ts');s=p.read_text().replace('    borderColor?: string;','    borderColor?: string;\n    transform?:string;\n    transformOrigin?:string;');p.write_text(s)
+p=Path('src/animation/BlueprintExtractor.ts');s=p.read_text().replace('filter: node.style.filter,','filter: node.style.filter,\n        transform:node.style.transform,\n        transformOrigin:node.style.transformOrigin,');p.write_text(s)
+p=Path('src/animation/SwarmEngine.ts');s=p.read_text();s=s.replace('        if (task.type === "TEXT_TYPE") {','        if (task.type === "TEXT_TYPE") {\n          const textScale=task.node.classList.contains("timeline-year")?.82+.18*work:1;\n          if(textScale!==1){task.node.style.transformOrigin="left top";task.node.style.transform=`scale(${textScale})`;}');s=s.replace('tx = x + s.x;','tx = x + s.x*textScale;').replace('ty = y + s.y;','ty = y + s.y*textScale;');p.write_text(s)

@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('src/animation/useLiveExperience.ts');s=p.read_text().replace('const title = entry.querySelector("h3");','const title = entry.matches("[data-timeline-entry]") ? entry.querySelector("h3") : null;');s=s.replace('    observer.observe(root);','    observer.observe(root);\n    const content=root.querySelector(".portfolio");if(content)observer.observe(content);');p.write_text(s)
+p=Path('src/animation/SwarmEngine.ts');s=p.read_text();s=s.replace('    ctx.fillRect(lx, 24, width, 17);','    const ly=Math.max(-a.y+4,Math.min(24,innerHeight-a.y-40));\n    ctx.fillRect(lx, ly, width, 17);');s=s.replace('ctx.fillText(label, lx + 5, 36);','ctx.fillText(label, lx + 5, ly+12);').replace('toLowerCase(), lx, 51','toLowerCase(), lx, ly+27');p.write_text(s)
+for name in ['revision-mobile.cjs','revision-tour.cjs']:
+ p=Path('tests')/name;s=p.read_text().replace("document.querySelector('[data-tour-state]').dataset", "document.querySelector('[data-tour-state]')?.dataset");p.write_text(s)

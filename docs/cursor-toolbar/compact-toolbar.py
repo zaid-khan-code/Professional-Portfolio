@@ -1,0 +1,8 @@
+from pathlib import Path
+p=Path('src/App.tsx');s=p.read_text(encoding='utf-8-sig').replace('<b>{snapshot.agents}</b> agents','<b>{snapshot.agents}</b> <span className="agent-count-label">agents</span>');s=s.replace('              {soundLabel}\n            </button>', '''              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>{audio?.enabled===false?<path d="m16 9 5 6m0-6-5 6"/>:<><path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/>{!audio?.running&&<circle cx="20" cy="4" r="2" fill="currentColor" stroke="none"/>}</>}</svg>
+            </button>''');s=s.replace('className="sound-control"','className="sound-control"\n              title={soundLabel}');s=s.replace('<button className="skip-intro" onClick={skip}>\n              Skip Intro ✕\n            </button>','<button className="skip-intro" onClick={skip} aria-label="Skip Intro" title="Skip Intro">×</button>');p.write_text(s,encoding='utf-8')
+p=Path('src/components/Portfolio.tsx');s=p.read_text(encoding='utf-8-sig');s=s.replace('''            <B>
+              <a className="micro" href={d.profile.resume} {...ext}>
+                ↓ VIEW CV ↗
+              </a>
+            </B>''','''            <div className="hero-cv-actions"><B type="RECTANGLE_DRAW"><a className="cv-button cv-button-primary" href={d.profile.resume} {...ext}>View CV <span aria-hidden="true">↗</span></a></B><B type="RECTANGLE_DRAW"><a className="cv-button cv-button-secondary" href={d.profile.resume} download="Zaid-Khan-CV.pdf">Download CV <span aria-hidden="true">↓</span></a></B></div>''');p.write_text(s,encoding='utf-8')
