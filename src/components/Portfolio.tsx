@@ -6,6 +6,8 @@ import { defaults as d } from "../data/content";
 import { headings, process } from "../data/presentation";
 import { B } from "./Build";
 import { Credentials, Career } from "./Timelines";
+const technologies = [...new Set(d.projects.filter((project) => project.published).flatMap((project) => project.technologies))];
+
 const ext = { target: "_blank", rel: "noopener noreferrer" };
 type Project = (typeof d.projects)[number];
 export function Portfolio({
@@ -19,6 +21,7 @@ export function Portfolio({
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [menu, setMenu] = useState(false);
+  const [tickerPaused, setTickerPaused] = useState(false);
   const projects = d.projects.filter((p) => p.published);
   const filtered = projects.filter(
     (p) =>
@@ -27,7 +30,7 @@ export function Portfolio({
           ? p.category.includes("Full-stack")
           : category === "Frontend"
             ? p.category.includes("Frontend")
-            : p.name === "Khatahub")) &&
+            : Boolean(p.demoUrl))) &&
       `${p.name} ${p.description} ${p.technologies.join(" ")}`
         .toLowerCase()
         .includes(query.toLowerCase()),
@@ -78,7 +81,7 @@ export function Portfolio({
               <span className="accent">FULL-STACK / BACKEND DEVELOPER</span>
               <br />
               <span className="muted">
-                PRODUCT BUILDER · CYBERSECURITY LEARNER
+                CURRENTLY PURSUING CYBERSECURITY
               </span>
             </B>
             <B className="availability">● AVAILABLE FOR COLLABORATION</B>
@@ -102,8 +105,8 @@ export function Portfolio({
             </B>
             <B>
               <p className="hero-role">
-                FULL-STACK &<br />
-                BACKEND DEVELOPER
+                FULL-STACK DEVELOPER<br />
+                CYBERSECURITY STUDENT
               </p>
             </B>
             <B className="hero-description">{d.hero.description}</B>
@@ -215,28 +218,22 @@ export function Portfolio({
               No matching projects. Try a different search or category.
             </p>
           )}
-          <div className="brands">
-            <B className="micro">
-              BUILT WITH
-              <br />
-              THE RIGHT TOOLS.
+          <div className="technology-ticker">
+            <B className="micro">BUILT WITH THE RIGHT TOOLS</B>
+            <B className="technology-window" type="RECTANGLE_DRAW">
+              <div className="technology-track" data-paused={tickerPaused}>
+                {[false, true].map((duplicate) => (
+                  <ul className="technology-list" key={String(duplicate)} aria-hidden={duplicate || undefined}>
+                    {technologies.map((tool) => <li key={tool}>{tool}</li>)}
+                  </ul>
+                ))}
+              </div>
             </B>
-            {["React", "Node.js", "PostgreSQL", "TypeScript", "Git"].map(
-              (t, i) => (
-                <B
-                  type={i ? "DUPLICATE" : "RECTANGLE_DRAW"}
-                  className="tool-logo"
-                  key={t}
-                >
-                  {t}
-                </B>
-              ),
-            )}
-            <B className="micro muted">
-              TECHNOLOGIES USED
-              <br />
-              ACROSS MY PROJECTS
-            </B>
+            <button className="technology-toggle" type="button"
+              aria-label={tickerPaused ? "Resume technology ticker" : "Pause technology ticker"}
+              onClick={() => setTickerPaused(!tickerPaused)}>
+              <span aria-hidden="true">{tickerPaused ? "▶" : "Ⅱ"}</span>
+            </button>
           </div>
         </section>
         <Credentials />
@@ -405,7 +402,10 @@ export function ProjectDialog({
     <dialog
       ref={ref}
       className="detail-dialog"
-      onCancel={onClose}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
       onClick={(e) => {
         if (e.target === ref.current) {
           const r = ref.current.getBoundingClientRect();
@@ -420,19 +420,20 @@ export function ProjectDialog({
       }}
       aria-labelledby="detail-title"
     >
-      <div className="dialog-content">
+      <header className="dialog-header">
+        <h2 id="detail-title" className="display">{project.name}</h2>
         <button
           className="dialog-close"
           onClick={onClose}
           aria-label="Close dialog"
+          autoFocus
         >
           ✕
         </button>
+      </header>
+      <div className="dialog-content" tabIndex={0} role="region" aria-label="Project details">
         <img src={project.image} alt={project.imageAlt} />
         <p className="micro accent">{project.category}</p>
-        <h2 id="detail-title" className="display">
-          {project.name}
-        </h2>
         <h3>Purpose</h3>
         <p>{project.purpose}</p>
         <h3>My contribution</h3>
