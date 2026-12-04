@@ -347,7 +347,6 @@ export function Portfolio({
             </div>
             <div className="contact-methods">{[
 { id:'email',label:'Email',handle:d.profile.email,url:'mailto:'+d.profile.email },
-{ id:'whatsapp',label:'Phone / WhatsApp',handle:d.profile.phone,url:d.profile.whatsapp },
 { id:'github',label:'GitHub',handle:'zaid-khan-code',url:d.profile.github },
 ...socialLinks,
 { id:'location',label:'Based in',handle:d.profile.location,url:'https://www.google.com/maps/search/Karachi' }

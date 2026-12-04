@@ -25,8 +25,8 @@ Counts checked against the source on **3 November 2026**:
 | Engineering process stages | **5** | Idea, plan, craft, polish, final frame |
 | Toolkit badges | **8** | React, TypeScript, Node.js, Express, PostgreSQL, Git, Vitest, Playwright |
 | Services | **2** | Web development and maintenance |
-| Contact information blocks | **11** | Email, WhatsApp, GitHub, Facebook, LinkedIn, X, Instagram, YouTube, TikTok, Threads and location |
-| Updated CV | **1 PDF, 3 pages** | Local view/download actions |
+| Contact information blocks | **10** | Email, GitHub, Facebook, LinkedIn, X, Instagram, YouTube, TikTok, Threads and location |
+| Updated CV | **1 PDF, 1 page** | Local view/download actions |
 | Simulated agent identities | **3** | Codex, Claude Code and Gemini |
 | Simultaneous cursors | **6 / 10 / 12** | Adaptive to viewport width |
 | Tour speed settings | **3** | 1×, 2× and 3× |
@@ -334,7 +334,7 @@ public/
 ├── assets/                         # Hero edits and project screenshots
 ├── agent-icons/                    # Local official-hosted artwork
 ├── cursors/                        # Original CUR and PNG variants
-└── cv/Zaid-Khan-CV-2026-11.pdf
+└── cv/Zaid-Khan-CV-2026-12.pdf
 
 tests/                              # Unit/browser scripts
 docs/                               # Screenshots and validation records
@@ -382,7 +382,7 @@ Open **http://127.0.0.1:4314/**. The port is strict: stop a previous instance of
 | Tail spacing and docking timing | `src/animation/DockingTrail.ts` |
 | Visual design and toolbar | `src/styles/site.css` |
 | Active hero artwork | `public/assets/portrait-no-books.png`, referenced by `Portfolio.tsx` |
-| CV file | `public/cv/Zaid-Khan-CV-2026-11.pdf` |
+| CV file | `public/cv/Zaid-Khan-CV-2026-12.pdf` |
 
 Use `published` for featured-project visibility. Keep issue dates in `YYYY-MM` form. After content changes, run tests/build and review responsive layouts; visible additions change the task graph and layer total.
 

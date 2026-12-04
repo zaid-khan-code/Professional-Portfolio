@@ -10,10 +10,8 @@ export const defaults = {
     brand: "Surely",
     availability: "Open to opportunities & project enquiries",
     fullName: "Muhammad Zaid Khan Khalil",
-    phone: "+92 3213809914",
-    whatsapp: "https://api.whatsapp.com/send/?phone=923213809914",
     github: "https://github.com/zaid-khan-code",
-    resume: "/cv/Zaid-Khan-CV-2026-11.pdf",
+    resume: "/cv/Zaid-Khan-CV-2026-12.pdf",
   },
   navigation: {
     projects: "Selected work",
@@ -25,7 +23,7 @@ export const defaults = {
     eyebrow: "DEVELOPER · PRODUCT BUILDER",
     title: "Practical ideas.\nWorking software.",
     description:
-      "I build full-stack web applications and am currently pursuing cybersecurity.",
+      "I build the apps. Next, I learn to break them.",
     primary: "Explore my work",
     secondary: "Get in touch",
     note: "From the interface to the database.",
@@ -227,9 +225,9 @@ export const defaults = {
       {
         name: "Founder",
         organization: "Atlas by Surely · Self-employed",
-        period: "June 2026 – Present",
+        period: "June 2026 – October 2026",
         description:
-          "Sindh, Pakistan · Remote. Founded a freelancing platform focused on verified work delivery and freelancer portfolio growth. Developed product strategy and system design, and conducted user research to improve marketplace operations.",
+          "Sindh, Pakistan · Remote. Founded a freelancing platform focused on verified work delivery and freelancer portfolio growth. Developed product strategy and system design, and conducted user research to improve marketplace operations. Closed in 2026.",
         published: true,
       },
       {
@@ -243,7 +241,7 @@ export const defaults = {
       {
         name: "Class Representative and Student Guide",
         organization: "Saylani Mass I.T Training (S.M.I.T) · Part-time",
-        period: "November 2025 – June 2026",
+        period: "November 2025 – April 2026",
         description:
           "Hybrid. Supported my batch with class updates, coordinated announcements and group discussions, and communicated student concerns to instructors.",
         published: true,
@@ -251,9 +249,9 @@ export const defaults = {
       {
         name: "Full-Stack Developer Intern",
         organization: "ESSPL (Electronic Safety and Security Private Limited)",
-        period: "November 2025 – April 2026",
+        period: "November 2025 – May 2026",
         description:
-          "Karachi, Pakistan\n\n• Architected and developed HR Management System backend modules using Node.js, Express.js, PostgreSQL, JWT, and bcrypt across employee, attendance, leave, shift, and job workflows.\n\n• Designed normalized PostgreSQL schemas and migrations; built REST APIs with three-tier RBAC for super_admin, HR, and employee roles.\n\n• Developed EMS Studio with React.js, TypeScript, Tailwind CSS, shadcn/ui, Vitest, and Playwright; collaborated through sprint planning and code reviews.",
+          "Karachi, Pakistan\n\n• Developed HR Management System backend modules using Node.js, Express.js, PostgreSQL, JWT, and bcrypt across employee, attendance, leave, shift, and job workflows.\n\n• Designed normalized PostgreSQL schemas and migrations; built REST APIs with three-tier RBAC for super_admin, HR, and employee roles.\n\n• Developed EMS Studio with React.js, TypeScript, Tailwind CSS, shadcn/ui, Vitest, and Playwright; collaborated through sprint planning and code reviews.",
         published: true,
       },
       {
@@ -287,7 +285,7 @@ export const defaults = {
         name: "Matric, Computer Science",
         organization: "Scholar School System",
         period: "April 2020 – April 2025",
-        description: "Grade: C.",
+        description: "",
         published: true,
       },
     ],
@@ -494,8 +492,6 @@ export const defaults = {
       "For development opportunities, software enquiries or a project you’d like to discuss, get in touch.",
     emailLabel: "Send an email",
     linkedinLabel: "Find me on LinkedIn",
-    phoneLabel: "Call me",
-    whatsappLabel: "WhatsApp",
     githubLabel: "GitHub",
     resumeLabel: "View CV from my earlier portfolio",
   },
